@@ -9,7 +9,7 @@
         "@ui5/webcomponents-fiori": "2.29.0",
         "@ui5/webcomponents-icons": "2.29.0",
         "gl-matrix": "^3.4.3",
-        "three": "0.187.0",
+        "three": "0.188.0",
         "three-html-render": "^0.2.0",
       },
       "devDependencies": {
@@ -356,7 +356,7 @@
 
     "supports-color": ["supports-color@7.2.0", "", { "dependencies": { "has-flag": "^4.0.0" } }, "sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw=="],
 
-    "three": ["three@0.187.0", "", {}, "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA=="],
+    "three": ["three@0.188.0", "", {}, "sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg=="],
 
     "three-html-render": ["three-html-render@0.2.0", "", { "peerDependencies": { "three": ">=0.150.0" }, "optionalPeers": ["three"] }, "sha512-Q3xjccHMDw08tGcoTmpkOYGoR4qW8FprPPmOcbwHlhbLBN1t3gJitxQOuXZgIfz54tRwUOdNjI6PKtD4t1qkEw=="],
 
